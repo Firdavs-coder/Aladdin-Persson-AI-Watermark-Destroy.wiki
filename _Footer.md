@@ -1,0 +1,1 @@
+# This prohect destroy watermark in image via AI
